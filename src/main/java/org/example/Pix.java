@@ -4,7 +4,7 @@ public class Pix implements MeioPagamento{
 
     @Override
     public void pagar(double valor) {
-        System.out.println("Pagando" + valor + "com  ");
+        System.out.println("Pagando " + valor + " com  " + tipo());
 
     }
 

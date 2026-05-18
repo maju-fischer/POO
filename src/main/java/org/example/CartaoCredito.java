@@ -4,8 +4,8 @@ public class CartaoCredito implements MeioPagamento{
 
 
     @Override
-    public void pagar(double valor) {;
-        System.out.println("Pagando R$ " + valor + " com ");
+    public void pagar(double valor) {
+        System.out.println("Pagando R$ " + valor + " com " + tipo());
     }
 
     @Override
